@@ -5,3 +5,4 @@ https://stackoverflow.com/questions/53431480/how-to-get-the-total-amount-of-cont
 https://docs.github.com/en/free-pro-team@latest/graphql
 Good:
 https://gist.github.com/paulmillr/2657075
+https://stackoverflow.com/questions/49209146/how-to-find-number-of-contributors-for-a-repository
