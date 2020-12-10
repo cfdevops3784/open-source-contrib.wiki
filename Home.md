@@ -6,3 +6,4 @@ https://docs.github.com/en/free-pro-team@latest/graphql
 Good:
 https://gist.github.com/paulmillr/2657075
 https://stackoverflow.com/questions/49209146/how-to-find-number-of-contributors-for-a-repository
+https://stackoverflow.com/questions/36410357/github-v3-api-list-contributors
