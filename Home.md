@@ -7,3 +7,9 @@ Good:
 https://gist.github.com/paulmillr/2657075
 https://stackoverflow.com/questions/49209146/how-to-find-number-of-contributors-for-a-repository
 https://stackoverflow.com/questions/36410357/github-v3-api-list-contributors
+https://github.community/
+https://github.community/t/api-github-list-contributors/13520
+https://clarle.github.io/yui3/yui/docs/app/app-contributors.html
+https://www.lostindetails.com/articles/get-contributor-stats-from-git
+https://www.codetriage.com/?language=Python
+https://twitter.com/catchafire
